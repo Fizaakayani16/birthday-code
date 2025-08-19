@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ms. Zainab Ayaz!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-decoration"></div>
+    <div class="container">
+        <div class="card">
+            <div class="birthday-cake">
+                <img src="images/cake.svg" alt="Birthday Cake" class="cake-image">
+            </div>
+            
+            <div class="floating-balloons">
+                <img src="images/balloon.svg" alt="Balloon" class="balloon-image balloon1">
+                <img src="images/balloon.svg" alt="Balloon" class="balloon-image balloon2">
+                <img src="images/balloon.svg" alt="Balloon" class="balloon-image balloon3">
+            </div>
+            
+            <div class="text-container">
+                <h1 class="title">Happy Birthday!</h1>
+                <h2 class="name">Ms. Zainab Ayaz</h2>
+                <p class="message">Thank you for being an amazing teacher and inspiring us every day. Your dedication, patience, and passion for teaching have made a significant impact on our lives. Wishing you a day filled with joy, laughter, and wonderful memories!</p>
+                <div class="gift-icon">
+                    <img src="images/gift.svg" alt="Gift" class="gift-image">
+                </div>
+                <button id="celebrateBtn" class="celebrate-btn">Celebrate!</button>
+            </div>
+        </div>
+        
+        <div class="balloons-container">
+            <!-- Balloons will be added via JavaScript -->
+        </div>
+        
+        <div class="confetti-container">
+            <!-- Confetti will be added via JavaScript -->
+        </div>
+    </div>
+    
+    <div class="gift-message hidden" id="giftMessage">
+        <div class="gift-inner">
+            <h3>A Special Message For You</h3>
+            <p>Dear Ms. Zainab,</p>
+            <p>On your special day, I want to thank you for all the knowledge and wisdom you've shared with us. Your guidance has helped me grow not just academically, but as a person too.</p>
+            <p>May your birthday be as wonderful as you are!</p>
+            <p class="signature">With love and gratitude,</p>
+            <p class="student-name">Fizaa Kayani</p>
+            <div class="photo-gallery">
+                <h4>Birthday Wishes Gallery</h4>
+                <div class="gallery-container">
+                    <div class="gallery-item">
+                        <div class="gallery-content">
+                            <i class="fas fa-graduation-cap gallery-icon"></i>
+                            <p>Thank you for your guidance</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-content">
+                            <i class="fas fa-book gallery-icon"></i>
+                            <p>You inspire us to learn</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-content">
+                            <i class="fas fa-heart gallery-icon"></i>
+                            <p>We appreciate you</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button id="closeBtn" class="close-btn">Close</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
